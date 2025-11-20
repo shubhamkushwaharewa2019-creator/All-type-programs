@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.scrolling-container {
+  width: 300px; 
+  overflow: hidden; 
+  border: 2px solid black;
+}
+
+.scrolling-images {
+  display: flex; 
+  animation: scrollX 5s linear infinite alternate;
+}
+
+.scrolling-images img {
+  width: 300px; 
+  height: 200px;
+  object-fit:fill;
+}
+
+@keyframes scrollX {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-300px); } 
+}
+</style>
+</head>
+<body>
+
+<div class="scrolling-container">
+  <div class="scrolling-images">
+    <img src="C:\Users\subha\OneDrive\Documents\dubai image1.jpg" alt="Image 1">
+    <img src="C:\Users\subha\OneDrive\Documents\dubai3.jpg" alt="Image 2">
+    <img src="C:\Users\subha\OneDrive\Documents\free-nature-images.jpg" alt="Image 3">
+    <img src="C:\Users\subha\OneDrive\Documents\goa4.jpg" alt="Image">
+  </div>
+</div>
+
+</body>
+</html>

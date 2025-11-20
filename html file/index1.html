@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>THIS IS MY FIRST EXAMPLE</title>
+</head>
+<div>
+  <h1>THIS IS MY PERSONAL INFORMATIOPN</h1>
+  <p>If you have intersted to see my personal information then click the button which you want to know about me.</p>
+  
+<style>
+h1 {
+    color:brown;
+}
+p {
+    color: rgb(243, 125, 23);
+}
+
+#showname {
+    color: blue;
+}
+#ageDisplay {
+    color:blueviolet
+}
+#showaddress {
+    color:rgb(32, 220, 157)
+}
+#profession {
+    color:rgb(113, 57, 74);
+}
+#sumresult {
+    color:chartreuse
+}
+.namebutton{
+    background-color: rgb(42, 165, 91);
+
+}
+
+.agebutton{
+    background-color: bisque;
+}
+.addressbutton {
+    background-color: darkorchid;
+}
+.professionbutton {
+    background-color: goldenrod;
+}
+.sumbutton {
+    background-color: lightpink;
+}
+.massage {
+    background-color: rgb(236, 84, 115);
+}
+</style>
+<center>
+<button class="namebutton"  onclick="showName()">Click me for name</button>
+  <p id="showname"></p></center>
+<center>
+  <button class="agebutton" onclick="showAge()">Click Me for age</button>
+  <p id="ageDisplay"></p></center>
+<center>
+  <button class="addressbutton" onclick="showaddress()">click me for address</button>
+  <p id="showaddress"></p>
+</center>
+  <center>
+   <button class="professionbutton" onclick="profession()">click me for profession</button>
+   <p id="profession"></p></center>
+
+<center>
+  <button class="sumbutton" onclick="sum()">Click me for result</button>
+  <p id="sumresult"></p></center>
+  <div style="text-align: center;">
+  <button class="massage" onclick="showMessage()">click me</button>
+  </div>
+
+  <script>
+
+    function profession(){
+        let pro="I am a collage student and currently i am pursuing a b-tech in computer science.";
+        document.getElementById("profession").innerHTML="your profassion is: "+pro;
+    }
+
+     function showaddress(){
+        let address="Gram-devmau daldal, dist-satna state-madhaya pradesh";
+        document.getElementById("showaddress").innerHTML="your address is: "+address;
+     }
+
+    function showName() {
+      let naam = "Subham kushwaha";
+      document.getElementById("showname").innerHTML = "Your name is: " + naam;
+    }
+
+    function sum() {
+      let x = 10;
+      let y = 20;
+      let z = x + y;
+      document.getElementById("sumresult").innerHTML = "Sum of two integers like 10 and 20 : " + z;
+    }
+
+    function showAge() {
+      let age = 25;
+      document.getElementById("ageDisplay").innerHTML = "Your age is: " + age;
+    }
+function showMessage() {
+alert("Hello! you can see all information about me.");
+}
+
+
+  </script>
+</body>
+</html>
